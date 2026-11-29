@@ -1341,6 +1341,28 @@
       "generated_at": "2026-11-28T15:24:03Z",
       "file_path": "/home/runner/work/almanac/almanac/knowledge/devops/unkernel-real-linux-kernel-compiled-to-webassembly.md",
       "status": "published"
+    },
+    "rag---real-world-use-cases": {
+      "title": "RAG - Real-world Use Cases",
+      "category": "ai",
+      "source": "manual",
+      "source_url": "",
+      "provider": "mock",
+      "model": "mock-engine-v1",
+      "generated_at": "2026-11-29T15:25:38Z",
+      "file_path": "/home/runner/work/almanac/almanac/knowledge/ai/rag---real-world-use-cases.md",
+      "status": "published"
+    },
+    "sharding---common-mistakes": {
+      "title": "Sharding - Common Mistakes",
+      "category": "system-design",
+      "source": "manual",
+      "source_url": "",
+      "provider": "gemini",
+      "model": "gemini-2.5-flash",
+      "generated_at": "2026-11-29T15:25:59Z",
+      "file_path": "/home/runner/work/almanac/almanac/knowledge/system-design/sharding---common-mistakes.md",
+      "status": "published"
     }
   },
   "skipped_topics": [
@@ -1363,9 +1385,9 @@
   ],
   "last_execution": {
     "status": "success",
-    "topic": "Unkernel: Real Linux kernel, compiled to WebAssembly",
-    "slug": "unkernel-real-linux-kernel-compiled-to-webassembly",
-    "timestamp": "2026-11-28T15:24:03Z"
+    "topic": "Sharding - Common Mistakes",
+    "slug": "sharding---common-mistakes",
+    "timestamp": "2026-11-29T15:25:59Z"
   },
-  "total_generated": 122
+  "total_generated": 124
 }
