@@ -1363,6 +1363,28 @@
       "generated_at": "2026-11-29T15:25:59Z",
       "file_path": "/home/runner/work/almanac/almanac/knowledge/system-design/sharding---common-mistakes.md",
       "status": "published"
+    },
+    "rag---interview-questions": {
+      "title": "RAG - Interview Questions",
+      "category": "ai",
+      "source": "manual",
+      "source_url": "",
+      "provider": "mock",
+      "model": "mock-engine-v1",
+      "generated_at": "2026-11-30T18:58:05Z",
+      "file_path": "/home/runner/work/almanac/almanac/knowledge/ai/rag---interview-questions.md",
+      "status": "published"
+    },
+    "nvdriver-is-a-clean-room-open-source-rust-linux-kernel-driver-for-nvidia-gpus": {
+      "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+      "category": "devops",
+      "source": "hackernews",
+      "source_url": "https://github.com/QuixiAI/nvdriver",
+      "provider": "gemini",
+      "model": "gemini-2.5-flash",
+      "generated_at": "2026-11-30T18:58:29Z",
+      "file_path": "/home/runner/work/almanac/almanac/knowledge/devops/nvdriver-is-a-clean-room-open-source-rust-linux-kernel-driver-for-nvidia-gpus.md",
+      "status": "published"
     }
   },
   "skipped_topics": [
@@ -1385,9 +1407,9 @@
   ],
   "last_execution": {
     "status": "success",
-    "topic": "Sharding - Common Mistakes",
-    "slug": "sharding---common-mistakes",
-    "timestamp": "2026-11-29T15:25:59Z"
+    "topic": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+    "slug": "nvdriver-is-a-clean-room-open-source-rust-linux-kernel-driver-for-nvidia-gpus",
+    "timestamp": "2026-11-30T18:58:29Z"
   },
-  "total_generated": 124
+  "total_generated": 126
 }
