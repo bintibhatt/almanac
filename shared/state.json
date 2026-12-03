@@ -1407,6 +1407,28 @@
       "generated_at": "2026-12-02T02:01:38Z",
       "file_path": "/home/runner/work/almanac/almanac/knowledge/system-design/sharding---real-world-use-cases.md",
       "status": "published"
+    },
+    "rag---debugging": {
+      "title": "RAG - Debugging",
+      "category": "ai",
+      "source": "manual",
+      "source_url": "",
+      "provider": "mock",
+      "model": "mock-engine-v1",
+      "generated_at": "2026-12-03T06:56:49Z",
+      "file_path": "/home/runner/work/almanac/almanac/knowledge/ai/rag---debugging.md",
+      "status": "published"
+    },
+    "sharding---interview-questions": {
+      "title": "Sharding - Interview Questions",
+      "category": "system-design",
+      "source": "manual",
+      "source_url": "",
+      "provider": "gemini",
+      "model": "gemini-2.5-flash",
+      "generated_at": "2026-12-03T06:57:09Z",
+      "file_path": "/home/runner/work/almanac/almanac/knowledge/system-design/sharding---interview-questions.md",
+      "status": "published"
     }
   },
   "skipped_topics": [
@@ -1429,9 +1451,9 @@
   ],
   "last_execution": {
     "status": "success",
-    "topic": "Sharding - Real-world Use Cases",
-    "slug": "sharding---real-world-use-cases",
-    "timestamp": "2026-12-02T02:01:38Z"
+    "topic": "Sharding - Interview Questions",
+    "slug": "sharding---interview-questions",
+    "timestamp": "2026-12-03T06:57:09Z"
   },
-  "total_generated": 128
+  "total_generated": 130
 }
