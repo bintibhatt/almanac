@@ -1451,6 +1451,28 @@
       "generated_at": "2026-12-04T14:40:32Z",
       "file_path": "/home/runner/work/almanac/almanac/knowledge/security/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-x.md",
       "status": "published"
+    },
+    "rag---monitoring": {
+      "title": "RAG - Monitoring",
+      "category": "ai",
+      "source": "manual",
+      "source_url": "",
+      "provider": "mock",
+      "model": "mock-engine-v1",
+      "generated_at": "2026-12-05T15:29:12Z",
+      "file_path": "/home/runner/work/almanac/almanac/knowledge/ai/rag---monitoring.md",
+      "status": "published"
+    },
+    "google-play-integrity-locks-out-alternative-operating-systems": {
+      "title": "Google Play Integrity locks out alternative operating systems",
+      "category": "system-design",
+      "source": "hackernews",
+      "source_url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+      "provider": "gemini",
+      "model": "gemini-2.5-flash",
+      "generated_at": "2026-12-05T15:29:36Z",
+      "file_path": "/home/runner/work/almanac/almanac/knowledge/system-design/google-play-integrity-locks-out-alternative-operating-systems.md",
+      "status": "published"
     }
   },
   "skipped_topics": [
@@ -1473,9 +1495,9 @@
   ],
   "last_execution": {
     "status": "success",
-    "topic": "US banks are sharing Social Security numbers with advertising giants Reddit, X",
-    "slug": "us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-x",
-    "timestamp": "2026-12-04T14:40:32Z"
+    "topic": "Google Play Integrity locks out alternative operating systems",
+    "slug": "google-play-integrity-locks-out-alternative-operating-systems",
+    "timestamp": "2026-12-05T15:29:36Z"
   },
-  "total_generated": 132
+  "total_generated": 134
 }
