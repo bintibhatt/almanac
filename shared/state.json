@@ -1473,6 +1473,28 @@
       "generated_at": "2026-12-05T15:29:36Z",
       "file_path": "/home/runner/work/almanac/almanac/knowledge/system-design/google-play-integrity-locks-out-alternative-operating-systems.md",
       "status": "published"
+    },
+    "rag---advanced-concepts": {
+      "title": "RAG - Advanced Concepts",
+      "category": "ai",
+      "source": "manual",
+      "source_url": "",
+      "provider": "mock",
+      "model": "mock-engine-v1",
+      "generated_at": "2026-12-06T15:31:36Z",
+      "file_path": "/home/runner/work/almanac/almanac/knowledge/ai/rag---advanced-concepts.md",
+      "status": "published"
+    },
+    "sharding---production-guide": {
+      "title": "Sharding - Production Guide",
+      "category": "system-design",
+      "source": "manual",
+      "source_url": "",
+      "provider": "gemini",
+      "model": "gemini-2.5-flash",
+      "generated_at": "2026-12-06T15:32:02Z",
+      "file_path": "/home/runner/work/almanac/almanac/knowledge/system-design/sharding---production-guide.md",
+      "status": "published"
     }
   },
   "skipped_topics": [
@@ -1495,9 +1517,9 @@
   ],
   "last_execution": {
     "status": "success",
-    "topic": "Google Play Integrity locks out alternative operating systems",
-    "slug": "google-play-integrity-locks-out-alternative-operating-systems",
-    "timestamp": "2026-12-05T15:29:36Z"
+    "topic": "Sharding - Production Guide",
+    "slug": "sharding---production-guide",
+    "timestamp": "2026-12-06T15:32:02Z"
   },
-  "total_generated": 134
+  "total_generated": 136
 }
