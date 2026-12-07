@@ -1495,6 +1495,28 @@
       "generated_at": "2026-12-06T15:32:02Z",
       "file_path": "/home/runner/work/almanac/almanac/knowledge/system-design/sharding---production-guide.md",
       "status": "published"
+    },
+    "rag---hands-on-tutorial": {
+      "title": "RAG - Hands-on Tutorial",
+      "category": "ai",
+      "source": "manual",
+      "source_url": "",
+      "provider": "mock",
+      "model": "mock-engine-v1",
+      "generated_at": "2026-12-07T19:01:43Z",
+      "file_path": "/home/runner/work/almanac/almanac/knowledge/ai/rag---hands-on-tutorial.md",
+      "status": "published"
+    },
+    "lawmakers-probe-data-security-at-id-verification-firms": {
+      "title": "Lawmakers Probe Data Security at ID Verification Firms",
+      "category": "security",
+      "source": "hackernews",
+      "source_url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+      "provider": "gemini",
+      "model": "gemini-2.5-flash",
+      "generated_at": "2026-12-07T19:03:32Z",
+      "file_path": "/home/runner/work/almanac/almanac/knowledge/security/lawmakers-probe-data-security-at-id-verification-firms.md",
+      "status": "published"
     }
   },
   "skipped_topics": [
@@ -1517,9 +1539,9 @@
   ],
   "last_execution": {
     "status": "success",
-    "topic": "Sharding - Production Guide",
-    "slug": "sharding---production-guide",
-    "timestamp": "2026-12-06T15:32:02Z"
+    "topic": "Lawmakers Probe Data Security at ID Verification Firms",
+    "slug": "lawmakers-probe-data-security-at-id-verification-firms",
+    "timestamp": "2026-12-07T19:03:32Z"
   },
-  "total_generated": 136
+  "total_generated": 138
 }
