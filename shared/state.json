@@ -1517,6 +1517,28 @@
       "generated_at": "2026-12-07T19:03:32Z",
       "file_path": "/home/runner/work/almanac/almanac/knowledge/security/lawmakers-probe-data-security-at-id-verification-firms.md",
       "status": "published"
+    },
+    "rag---design-patterns": {
+      "title": "RAG - Design Patterns",
+      "category": "ai",
+      "source": "manual",
+      "source_url": "",
+      "provider": "mock",
+      "model": "mock-engine-v1",
+      "generated_at": "2026-12-08T18:04:08Z",
+      "file_path": "/home/runner/work/almanac/almanac/knowledge/ai/rag---design-patterns.md",
+      "status": "published"
+    },
+    "system-settings-and-its-last-mile-problem": {
+      "title": "System Settings and its last mile problem",
+      "category": "system-design",
+      "source": "hackernews",
+      "source_url": "https://unsung.aresluna.org/system-settings-and-its-last-mile-problem/",
+      "provider": "gemini",
+      "model": "gemini-2.5-flash",
+      "generated_at": "2026-12-08T18:05:02Z",
+      "file_path": "/home/runner/work/almanac/almanac/knowledge/system-design/system-settings-and-its-last-mile-problem.md",
+      "status": "published"
     }
   },
   "skipped_topics": [
@@ -1539,9 +1561,9 @@
   ],
   "last_execution": {
     "status": "success",
-    "topic": "Lawmakers Probe Data Security at ID Verification Firms",
-    "slug": "lawmakers-probe-data-security-at-id-verification-firms",
-    "timestamp": "2026-12-07T19:03:32Z"
+    "topic": "System Settings and its last mile problem",
+    "slug": "system-settings-and-its-last-mile-problem",
+    "timestamp": "2026-12-08T18:05:02Z"
   },
-  "total_generated": 138
+  "total_generated": 140
 }
