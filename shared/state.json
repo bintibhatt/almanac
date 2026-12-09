@@ -1539,6 +1539,28 @@
       "generated_at": "2026-12-08T18:05:02Z",
       "file_path": "/home/runner/work/almanac/almanac/knowledge/system-design/system-settings-and-its-last-mile-problem.md",
       "status": "published"
+    },
+    "vector-databases---overview": {
+      "title": "Vector Databases - Overview",
+      "category": "ai",
+      "source": "manual",
+      "source_url": "",
+      "provider": "mock",
+      "model": "mock-engine-v1",
+      "generated_at": "2026-12-09T20:34:40Z",
+      "file_path": "/home/runner/work/almanac/almanac/knowledge/ai/vector-databases---overview.md",
+      "status": "published"
+    },
+    "anthropic-tries-to-block-claude-from-being-used-to-crack-security-systems": {
+      "title": "Anthropic tries to block Claude from being used to crack security systems",
+      "category": "security",
+      "source": "hackernews",
+      "source_url": "https://www.bbc.com/news/articles/cmg46px4gee7o",
+      "provider": "gemini",
+      "model": "gemini-2.5-flash",
+      "generated_at": "2026-12-09T20:35:18Z",
+      "file_path": "/home/runner/work/almanac/almanac/knowledge/security/anthropic-tries-to-block-claude-from-being-used-to-crack-security-systems.md",
+      "status": "published"
     }
   },
   "skipped_topics": [
@@ -1561,9 +1583,9 @@
   ],
   "last_execution": {
     "status": "success",
-    "topic": "System Settings and its last mile problem",
-    "slug": "system-settings-and-its-last-mile-problem",
-    "timestamp": "2026-12-08T18:05:02Z"
+    "topic": "Anthropic tries to block Claude from being used to crack security systems",
+    "slug": "anthropic-tries-to-block-claude-from-being-used-to-crack-security-systems",
+    "timestamp": "2026-12-09T20:35:18Z"
   },
-  "total_generated": 140
+  "total_generated": 142
 }
