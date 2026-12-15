@@ -1649,6 +1649,28 @@
       "generated_at": "2026-12-13T21:18:25Z",
       "file_path": "/home/runner/work/almanac/almanac/knowledge/system-design/sharding---monitoring.md",
       "status": "published"
+    },
+    "vector-databases---interview-questions": {
+      "title": "Vector Databases - Interview Questions",
+      "category": "ai",
+      "source": "manual",
+      "source_url": "",
+      "provider": "mock",
+      "model": "mock-engine-v1",
+      "generated_at": "2026-12-15T01:21:08Z",
+      "file_path": "/home/runner/work/almanac/almanac/knowledge/ai/vector-databases---interview-questions.md",
+      "status": "published"
+    },
+    "unauthorized-access-to-the-information-system-of-frances-ministry-of-finance": {
+      "title": "Unauthorized access to the information system of France's Ministry of Finance",
+      "category": "security",
+      "source": "hackernews",
+      "source_url": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/",
+      "provider": "gemini",
+      "model": "gemini-2.5-flash",
+      "generated_at": "2026-12-15T01:21:31Z",
+      "file_path": "/home/runner/work/almanac/almanac/knowledge/security/unauthorized-access-to-the-information-system-of-frances-ministry-of-finance.md",
+      "status": "published"
     }
   },
   "skipped_topics": [
@@ -1671,9 +1693,9 @@
   ],
   "last_execution": {
     "status": "success",
-    "topic": "Sharding - Monitoring",
-    "slug": "sharding---monitoring",
-    "timestamp": "2026-12-13T21:18:25Z"
+    "topic": "Unauthorized access to the information system of France's Ministry of Finance",
+    "slug": "unauthorized-access-to-the-information-system-of-frances-ministry-of-finance",
+    "timestamp": "2026-12-15T01:21:31Z"
   },
-  "total_generated": 150
+  "total_generated": 152
 }
