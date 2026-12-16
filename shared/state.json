@@ -1671,6 +1671,28 @@
       "generated_at": "2026-12-15T01:21:31Z",
       "file_path": "/home/runner/work/almanac/almanac/knowledge/security/unauthorized-access-to-the-information-system-of-frances-ministry-of-finance.md",
       "status": "published"
+    },
+    "vector-databases---production-guide": {
+      "title": "Vector Databases - Production Guide",
+      "category": "ai",
+      "source": "manual",
+      "source_url": "",
+      "provider": "mock",
+      "model": "mock-engine-v1",
+      "generated_at": "2026-12-16T02:11:23Z",
+      "file_path": "/home/runner/work/almanac/almanac/knowledge/ai/vector-databases---production-guide.md",
+      "status": "published"
+    },
+    "privacy-and-security-notice-health100-personal-health-records-privacy-policy": {
+      "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
+      "category": "security",
+      "source": "hackernews",
+      "source_url": "https://www.health100.com/phr_privacy_policy",
+      "provider": "gemini",
+      "model": "gemini-2.5-flash",
+      "generated_at": "2026-12-16T02:11:50Z",
+      "file_path": "/home/runner/work/almanac/almanac/knowledge/security/privacy-and-security-notice-health100-personal-health-records-privacy-policy.md",
+      "status": "published"
     }
   },
   "skipped_topics": [
@@ -1693,9 +1715,9 @@
   ],
   "last_execution": {
     "status": "success",
-    "topic": "Unauthorized access to the information system of France's Ministry of Finance",
-    "slug": "unauthorized-access-to-the-information-system-of-frances-ministry-of-finance",
-    "timestamp": "2026-12-15T01:21:31Z"
+    "topic": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
+    "slug": "privacy-and-security-notice-health100-personal-health-records-privacy-policy",
+    "timestamp": "2026-12-16T02:11:50Z"
   },
-  "total_generated": 152
+  "total_generated": 154
 }
