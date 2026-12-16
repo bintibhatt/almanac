@@ -1693,6 +1693,28 @@
       "generated_at": "2026-12-16T02:11:50Z",
       "file_path": "/home/runner/work/almanac/almanac/knowledge/security/privacy-and-security-notice-health100-personal-health-records-privacy-policy.md",
       "status": "published"
+    },
+    "vector-databases---debugging": {
+      "title": "Vector Databases - Debugging",
+      "category": "ai",
+      "source": "manual",
+      "source_url": "",
+      "provider": "mock",
+      "model": "mock-engine-v1",
+      "generated_at": "2026-12-16T17:00:34Z",
+      "file_path": "/home/runner/work/almanac/almanac/knowledge/ai/vector-databases---debugging.md",
+      "status": "published"
+    },
+    "sharding---advanced-concepts": {
+      "title": "Sharding - Advanced Concepts",
+      "category": "system-design",
+      "source": "manual",
+      "source_url": "",
+      "provider": "gemini",
+      "model": "gemini-2.5-flash",
+      "generated_at": "2026-12-16T17:01:35Z",
+      "file_path": "/home/runner/work/almanac/almanac/knowledge/system-design/sharding---advanced-concepts.md",
+      "status": "published"
     }
   },
   "skipped_topics": [
@@ -1715,9 +1737,9 @@
   ],
   "last_execution": {
     "status": "success",
-    "topic": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
-    "slug": "privacy-and-security-notice-health100-personal-health-records-privacy-policy",
-    "timestamp": "2026-12-16T02:11:50Z"
+    "topic": "Sharding - Advanced Concepts",
+    "slug": "sharding---advanced-concepts",
+    "timestamp": "2026-12-16T17:01:35Z"
   },
-  "total_generated": 154
+  "total_generated": 156
 }
