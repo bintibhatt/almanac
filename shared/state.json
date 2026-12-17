@@ -1715,6 +1715,28 @@
       "generated_at": "2026-12-16T17:01:35Z",
       "file_path": "/home/runner/work/almanac/almanac/knowledge/system-design/sharding---advanced-concepts.md",
       "status": "published"
+    },
+    "vector-databases---scaling": {
+      "title": "Vector Databases - Scaling",
+      "category": "ai",
+      "source": "manual",
+      "source_url": "",
+      "provider": "mock",
+      "model": "mock-engine-v1",
+      "generated_at": "2026-12-17T12:49:33Z",
+      "file_path": "/home/runner/work/almanac/almanac/knowledge/ai/vector-databases---scaling.md",
+      "status": "published"
+    },
+    "linux-privilege-escalation-on-every-kernel-from-v420": {
+      "title": "Linux privilege escalation on every kernel from v4.20",
+      "category": "devops",
+      "source": "hackernews",
+      "source_url": "https://seclists.org/oss-sec/2026/q4/1214",
+      "provider": "gemini",
+      "model": "gemini-2.5-flash",
+      "generated_at": "2026-12-17T12:50:00Z",
+      "file_path": "/home/runner/work/almanac/almanac/knowledge/devops/linux-privilege-escalation-on-every-kernel-from-v420.md",
+      "status": "published"
     }
   },
   "skipped_topics": [
@@ -1737,9 +1759,9 @@
   ],
   "last_execution": {
     "status": "success",
-    "topic": "Sharding - Advanced Concepts",
-    "slug": "sharding---advanced-concepts",
-    "timestamp": "2026-12-16T17:01:35Z"
+    "topic": "Linux privilege escalation on every kernel from v4.20",
+    "slug": "linux-privilege-escalation-on-every-kernel-from-v420",
+    "timestamp": "2026-12-17T12:50:00Z"
   },
-  "total_generated": 156
+  "total_generated": 158
 }
