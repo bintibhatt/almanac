@@ -1737,6 +1737,28 @@
       "generated_at": "2026-12-17T12:50:00Z",
       "file_path": "/home/runner/work/almanac/almanac/knowledge/devops/linux-privilege-escalation-on-every-kernel-from-v420.md",
       "status": "published"
+    },
+    "vector-databases---monitoring": {
+      "title": "Vector Databases - Monitoring",
+      "category": "ai",
+      "source": "manual",
+      "source_url": "",
+      "provider": "mock",
+      "model": "mock-engine-v1",
+      "generated_at": "2026-12-18T12:27:39Z",
+      "file_path": "/home/runner/work/almanac/almanac/knowledge/ai/vector-databases---monitoring.md",
+      "status": "published"
+    },
+    "formally-verifying-signals-security-at-the-machine-code-level": {
+      "title": "Formally Verifying Signal's Security at the Machine-Code Level",
+      "category": "security",
+      "source": "hackernews",
+      "source_url": "https://arxiv.org/abs/2612.26424",
+      "provider": "gemini",
+      "model": "gemini-2.5-flash",
+      "generated_at": "2026-12-18T12:28:03Z",
+      "file_path": "/home/runner/work/almanac/almanac/knowledge/security/formally-verifying-signals-security-at-the-machine-code-level.md",
+      "status": "published"
     }
   },
   "skipped_topics": [
@@ -1759,9 +1781,9 @@
   ],
   "last_execution": {
     "status": "success",
-    "topic": "Linux privilege escalation on every kernel from v4.20",
-    "slug": "linux-privilege-escalation-on-every-kernel-from-v420",
-    "timestamp": "2026-12-17T12:50:00Z"
+    "topic": "Formally Verifying Signal's Security at the Machine-Code Level",
+    "slug": "formally-verifying-signals-security-at-the-machine-code-level",
+    "timestamp": "2026-12-18T12:28:03Z"
   },
-  "total_generated": 158
+  "total_generated": 160
 }
