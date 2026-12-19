@@ -1759,6 +1759,28 @@
       "generated_at": "2026-12-18T12:28:03Z",
       "file_path": "/home/runner/work/almanac/almanac/knowledge/security/formally-verifying-signals-security-at-the-machine-code-level.md",
       "status": "published"
+    },
+    "vector-databases---advanced-concepts": {
+      "title": "Vector Databases - Advanced Concepts",
+      "category": "ai",
+      "source": "manual",
+      "source_url": "",
+      "provider": "mock",
+      "model": "mock-engine-v1",
+      "generated_at": "2026-12-19T11:50:25Z",
+      "file_path": "/home/runner/work/almanac/almanac/knowledge/ai/vector-databases---advanced-concepts.md",
+      "status": "published"
+    },
+    "sharding---hands-on-tutorial": {
+      "title": "Sharding - Hands-on Tutorial",
+      "category": "system-design",
+      "source": "manual",
+      "source_url": "",
+      "provider": "gemini",
+      "model": "gemini-2.5-flash",
+      "generated_at": "2026-12-19T11:50:51Z",
+      "file_path": "/home/runner/work/almanac/almanac/knowledge/system-design/sharding---hands-on-tutorial.md",
+      "status": "published"
     }
   },
   "skipped_topics": [
@@ -1781,9 +1803,9 @@
   ],
   "last_execution": {
     "status": "success",
-    "topic": "Formally Verifying Signal's Security at the Machine-Code Level",
-    "slug": "formally-verifying-signals-security-at-the-machine-code-level",
-    "timestamp": "2026-12-18T12:28:03Z"
+    "topic": "Sharding - Hands-on Tutorial",
+    "slug": "sharding---hands-on-tutorial",
+    "timestamp": "2026-12-19T11:50:51Z"
   },
-  "total_generated": 160
+  "total_generated": 162
 }
