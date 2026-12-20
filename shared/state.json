@@ -1781,6 +1781,28 @@
       "generated_at": "2026-12-19T11:50:51Z",
       "file_path": "/home/runner/work/almanac/almanac/knowledge/system-design/sharding---hands-on-tutorial.md",
       "status": "published"
+    },
+    "vector-databases---hands-on-tutorial": {
+      "title": "Vector Databases - Hands-on Tutorial",
+      "category": "ai",
+      "source": "manual",
+      "source_url": "",
+      "provider": "mock",
+      "model": "mock-engine-v1",
+      "generated_at": "2026-12-20T11:56:31Z",
+      "file_path": "/home/runner/work/almanac/almanac/knowledge/ai/vector-databases---hands-on-tutorial.md",
+      "status": "published"
+    },
+    "sharding---design-patterns": {
+      "title": "Sharding - Design Patterns",
+      "category": "system-design",
+      "source": "manual",
+      "source_url": "",
+      "provider": "gemini",
+      "model": "gemini-2.5-flash",
+      "generated_at": "2026-12-20T11:56:49Z",
+      "file_path": "/home/runner/work/almanac/almanac/knowledge/system-design/sharding---design-patterns.md",
+      "status": "published"
     }
   },
   "skipped_topics": [
@@ -1803,9 +1825,9 @@
   ],
   "last_execution": {
     "status": "success",
-    "topic": "Sharding - Hands-on Tutorial",
-    "slug": "sharding---hands-on-tutorial",
-    "timestamp": "2026-12-19T11:50:51Z"
+    "topic": "Sharding - Design Patterns",
+    "slug": "sharding---design-patterns",
+    "timestamp": "2026-12-20T11:56:49Z"
   },
-  "total_generated": 162
+  "total_generated": 164
 }
