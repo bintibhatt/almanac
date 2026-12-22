@@ -1803,6 +1803,28 @@
       "generated_at": "2026-12-20T11:56:49Z",
       "file_path": "/home/runner/work/almanac/almanac/knowledge/system-design/sharding---design-patterns.md",
       "status": "published"
+    },
+    "vector-databases---design-patterns": {
+      "title": "Vector Databases - Design Patterns",
+      "category": "ai",
+      "source": "manual",
+      "source_url": "",
+      "provider": "mock",
+      "model": "mock-engine-v1",
+      "generated_at": "2026-12-22T13:50:47Z",
+      "file_path": "/home/runner/work/almanac/almanac/knowledge/ai/vector-databases---design-patterns.md",
+      "status": "published"
+    },
+    "distributed-locks---overview": {
+      "title": "Distributed Locks - Overview",
+      "category": "system-design",
+      "source": "manual",
+      "source_url": "",
+      "provider": "gemini",
+      "model": "gemini-2.5-flash",
+      "generated_at": "2026-12-22T13:51:11Z",
+      "file_path": "/home/runner/work/almanac/almanac/knowledge/system-design/distributed-locks---overview.md",
+      "status": "published"
     }
   },
   "skipped_topics": [
@@ -1825,9 +1847,9 @@
   ],
   "last_execution": {
     "status": "success",
-    "topic": "Sharding - Design Patterns",
-    "slug": "sharding---design-patterns",
-    "timestamp": "2026-12-20T11:56:49Z"
+    "topic": "Distributed Locks - Overview",
+    "slug": "distributed-locks---overview",
+    "timestamp": "2026-12-22T13:51:11Z"
   },
-  "total_generated": 164
+  "total_generated": 166
 }
