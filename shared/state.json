@@ -1869,6 +1869,28 @@
       "generated_at": "2026-12-24T13:40:09Z",
       "file_path": "/home/runner/work/almanac/almanac/knowledge/system-design/distributed-locks---architecture.md",
       "status": "published"
+    },
+    "inference-optimization---internals": {
+      "title": "Inference Optimization - Internals",
+      "category": "ai",
+      "source": "manual",
+      "source_url": "",
+      "provider": "mock",
+      "model": "mock-engine-v1",
+      "generated_at": "2026-12-25T13:30:37Z",
+      "file_path": "/home/runner/work/almanac/almanac/knowledge/ai/inference-optimization---internals.md",
+      "status": "published"
+    },
+    "distributed-locks---internals": {
+      "title": "Distributed Locks - Internals",
+      "category": "system-design",
+      "source": "manual",
+      "source_url": "",
+      "provider": "gemini",
+      "model": "gemini-2.5-flash",
+      "generated_at": "2026-12-25T13:31:02Z",
+      "file_path": "/home/runner/work/almanac/almanac/knowledge/system-design/distributed-locks---internals.md",
+      "status": "published"
     }
   },
   "skipped_topics": [
@@ -1891,9 +1913,9 @@
   ],
   "last_execution": {
     "status": "success",
-    "topic": "Distributed Locks - Architecture",
-    "slug": "distributed-locks---architecture",
-    "timestamp": "2026-12-24T13:40:09Z"
+    "topic": "Distributed Locks - Internals",
+    "slug": "distributed-locks---internals",
+    "timestamp": "2026-12-25T13:31:02Z"
   },
-  "total_generated": 170
+  "total_generated": 172
 }
