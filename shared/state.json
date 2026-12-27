@@ -1913,6 +1913,28 @@
       "generated_at": "2026-12-26T12:50:20Z",
       "file_path": "/home/runner/work/almanac/almanac/knowledge/system-design/a-proposal-for-a-new-kde-design-system.md",
       "status": "published"
+    },
+    "inference-optimization---common-mistakes": {
+      "title": "Inference Optimization - Common Mistakes",
+      "category": "ai",
+      "source": "manual",
+      "source_url": "",
+      "provider": "mock",
+      "model": "mock-engine-v1",
+      "generated_at": "2026-12-27T12:59:52Z",
+      "file_path": "/home/runner/work/almanac/almanac/knowledge/ai/inference-optimization---common-mistakes.md",
+      "status": "published"
+    },
+    "distributed-locks---best-practices": {
+      "title": "Distributed Locks - Best Practices",
+      "category": "system-design",
+      "source": "manual",
+      "source_url": "",
+      "provider": "gemini",
+      "model": "gemini-2.5-flash",
+      "generated_at": "2026-12-27T13:00:22Z",
+      "file_path": "/home/runner/work/almanac/almanac/knowledge/system-design/distributed-locks---best-practices.md",
+      "status": "published"
     }
   },
   "skipped_topics": [
@@ -1935,9 +1957,9 @@
   ],
   "last_execution": {
     "status": "success",
-    "topic": "A proposal for a new KDE design system",
-    "slug": "a-proposal-for-a-new-kde-design-system",
-    "timestamp": "2026-12-26T12:50:20Z"
+    "topic": "Distributed Locks - Best Practices",
+    "slug": "distributed-locks---best-practices",
+    "timestamp": "2026-12-27T13:00:22Z"
   },
-  "total_generated": 174
+  "total_generated": 176
 }
