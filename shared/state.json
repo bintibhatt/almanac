@@ -1957,6 +1957,28 @@
       "generated_at": "2026-12-28T16:15:03Z",
       "file_path": "/home/runner/work/almanac/almanac/knowledge/system-design/distributed-locks---common-mistakes.md",
       "status": "published"
+    },
+    "inference-optimization---interview-questions": {
+      "title": "Inference Optimization - Interview Questions",
+      "category": "ai",
+      "source": "manual",
+      "source_url": "",
+      "provider": "mock",
+      "model": "mock-engine-v1",
+      "generated_at": "2026-12-29T14:53:05Z",
+      "file_path": "/home/runner/work/almanac/almanac/knowledge/ai/inference-optimization---interview-questions.md",
+      "status": "published"
+    },
+    "rebios-get-legacy-bios-back-on-uefi-only-systems": {
+      "title": "ReBIOS: Get legacy BIOS back on UEFI-only systems",
+      "category": "system-design",
+      "source": "hackernews",
+      "source_url": "https://github.com/ReBIOS-Project/ReBIOS",
+      "provider": "gemini",
+      "model": "gemini-2.5-flash",
+      "generated_at": "2026-12-29T14:53:27Z",
+      "file_path": "/home/runner/work/almanac/almanac/knowledge/system-design/rebios-get-legacy-bios-back-on-uefi-only-systems.md",
+      "status": "published"
     }
   },
   "skipped_topics": [
@@ -1979,9 +2001,9 @@
   ],
   "last_execution": {
     "status": "success",
-    "topic": "Distributed Locks - Common Mistakes",
-    "slug": "distributed-locks---common-mistakes",
-    "timestamp": "2026-12-28T16:15:03Z"
+    "topic": "ReBIOS: Get legacy BIOS back on UEFI-only systems",
+    "slug": "rebios-get-legacy-bios-back-on-uefi-only-systems",
+    "timestamp": "2026-12-29T14:53:27Z"
   },
-  "total_generated": 178
+  "total_generated": 180
 }
