@@ -2001,6 +2001,28 @@
       "generated_at": "2026-12-30T14:00:36Z",
       "file_path": "/home/runner/work/almanac/almanac/knowledge/security/show-hn-websites-that-closed-for-the-holidays-for-security-reasons.md",
       "status": "published"
+    },
+    "inference-optimization---debugging": {
+      "title": "Inference Optimization - Debugging",
+      "category": "ai",
+      "source": "manual",
+      "source_url": "",
+      "provider": "mock",
+      "model": "mock-engine-v1",
+      "generated_at": "2026-12-31T14:16:42Z",
+      "file_path": "/home/runner/work/almanac/almanac/knowledge/ai/inference-optimization---debugging.md",
+      "status": "published"
+    },
+    "distributed-locks---real-world-use-cases": {
+      "title": "Distributed Locks - Real-world Use Cases",
+      "category": "system-design",
+      "source": "manual",
+      "source_url": "",
+      "provider": "gemini",
+      "model": "gemini-2.5-flash",
+      "generated_at": "2026-12-31T14:17:02Z",
+      "file_path": "/home/runner/work/almanac/almanac/knowledge/system-design/distributed-locks---real-world-use-cases.md",
+      "status": "published"
     }
   },
   "skipped_topics": [
@@ -2023,9 +2045,9 @@
   ],
   "last_execution": {
     "status": "success",
-    "topic": "Show HN: Websites that closed for the holidays for security reasons",
-    "slug": "show-hn-websites-that-closed-for-the-holidays-for-security-reasons",
-    "timestamp": "2026-12-30T14:00:36Z"
+    "topic": "Distributed Locks - Real-world Use Cases",
+    "slug": "distributed-locks---real-world-use-cases",
+    "timestamp": "2026-12-31T14:17:02Z"
   },
-  "total_generated": 182
+  "total_generated": 184
 }
