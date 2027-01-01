@@ -2023,6 +2023,28 @@
       "generated_at": "2026-12-31T14:17:02Z",
       "file_path": "/home/runner/work/almanac/almanac/knowledge/system-design/distributed-locks---real-world-use-cases.md",
       "status": "published"
+    },
+    "inference-optimization---scaling": {
+      "title": "Inference Optimization - Scaling",
+      "category": "ai",
+      "source": "manual",
+      "source_url": "",
+      "provider": "mock",
+      "model": "mock-engine-v1",
+      "generated_at": "2027-01-01T14:50:16Z",
+      "file_path": "/home/runner/work/almanac/almanac/knowledge/ai/inference-optimization---scaling.md",
+      "status": "published"
+    },
+    "squid-reveal-a-different-evolutionary-route-to-complex-nervous-systems": {
+      "title": "Squid reveal a different evolutionary route to complex nervous systems",
+      "category": "system-design",
+      "source": "hackernews",
+      "source_url": "https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/",
+      "provider": "gemini",
+      "model": "gemini-2.5-flash",
+      "generated_at": "2027-01-01T14:50:41Z",
+      "file_path": "/home/runner/work/almanac/almanac/knowledge/system-design/squid-reveal-a-different-evolutionary-route-to-complex-nervous-systems.md",
+      "status": "published"
     }
   },
   "skipped_topics": [
@@ -2045,9 +2067,9 @@
   ],
   "last_execution": {
     "status": "success",
-    "topic": "Distributed Locks - Real-world Use Cases",
-    "slug": "distributed-locks---real-world-use-cases",
-    "timestamp": "2026-12-31T14:17:02Z"
+    "topic": "Squid reveal a different evolutionary route to complex nervous systems",
+    "slug": "squid-reveal-a-different-evolutionary-route-to-complex-nervous-systems",
+    "timestamp": "2027-01-01T14:50:41Z"
   },
-  "total_generated": 184
+  "total_generated": 186
 }
