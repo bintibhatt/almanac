@@ -2045,6 +2045,28 @@
       "generated_at": "2027-01-01T14:50:41Z",
       "file_path": "/home/runner/work/almanac/almanac/knowledge/system-design/squid-reveal-a-different-evolutionary-route-to-complex-nervous-systems.md",
       "status": "published"
+    },
+    "inference-optimization---monitoring": {
+      "title": "Inference Optimization - Monitoring",
+      "category": "ai",
+      "source": "manual",
+      "source_url": "",
+      "provider": "mock",
+      "model": "mock-engine-v1",
+      "generated_at": "2027-01-02T13:28:13Z",
+      "file_path": "/home/runner/work/almanac/almanac/knowledge/ai/inference-optimization---monitoring.md",
+      "status": "published"
+    },
+    "my-250-kilowatt-home-radar-system": {
+      "title": "My 250-kilowatt home radar system",
+      "category": "system-design",
+      "source": "hackernews",
+      "source_url": "https://beala.substack.com/p/my-250-kilowatt-home-radar-system",
+      "provider": "gemini",
+      "model": "gemini-2.5-flash",
+      "generated_at": "2027-01-02T13:28:34Z",
+      "file_path": "/home/runner/work/almanac/almanac/knowledge/system-design/my-250-kilowatt-home-radar-system.md",
+      "status": "published"
     }
   },
   "skipped_topics": [
@@ -2067,9 +2089,9 @@
   ],
   "last_execution": {
     "status": "success",
-    "topic": "Squid reveal a different evolutionary route to complex nervous systems",
-    "slug": "squid-reveal-a-different-evolutionary-route-to-complex-nervous-systems",
-    "timestamp": "2027-01-01T14:50:41Z"
+    "topic": "My 250-kilowatt home radar system",
+    "slug": "my-250-kilowatt-home-radar-system",
+    "timestamp": "2027-01-02T13:28:34Z"
   },
-  "total_generated": 186
+  "total_generated": 188
 }
